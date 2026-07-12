@@ -1,15 +1,6 @@
 {
   "functions": {
-    "*.php": {
-      "runtime": "vercel-php@0.7.3"
-    },
-    "farmer/*.php": {
-      "runtime": "vercel-php@0.7.3"
-    },
-    "provider/*.php": {
-      "runtime": "vercel-php@0.7.3"
-    },
-    "admin/*.php": {
+    "api/index.php": {
       "runtime": "vercel-php@0.7.3"
     }
   },
@@ -27,24 +18,8 @@
       "dest": "/favicon.ico"
     },
     {
-      "src": "/$",
-      "dest": "/index.php"
-    },
-    {
-      "src": "/farmer/(.*)",
-      "dest": "/farmer/$1"
-    },
-    {
-      "src": "/provider/(.*)",
-      "dest": "/provider/$1"
-    },
-    {
-      "src": "/admin/(.*)",
-      "dest": "/admin/$1"
-    },
-    {
       "src": "/(.*)",
-      "dest": "/$1"
+      "dest": "/api/index.php"
     }
   ]
 }
