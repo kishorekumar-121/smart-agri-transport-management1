@@ -1,0 +1,19 @@
+# Smart Agri Transport Management System - Git Ignore
+
+# Local php runtime folder (exclude the php binary files if they are in root, but here they are in scratch/php. If they copied them inside, exclude them)
+php/
+php.ini
+setup_ini.php
+create_admin.php
+
+# Local sessions
+sessions/
+session_dir/
+php/sessions/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

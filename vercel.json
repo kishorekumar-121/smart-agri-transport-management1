@@ -1,0 +1,50 @@
+{
+  "functions": {
+    "*.php": {
+      "runtime": "vercel-php@0.7.3"
+    },
+    "farmer/*.php": {
+      "runtime": "vercel-php@0.7.3"
+    },
+    "provider/*.php": {
+      "runtime": "vercel-php@0.7.3"
+    },
+    "admin/*.php": {
+      "runtime": "vercel-php@0.7.3"
+    }
+  },
+  "routes": [
+    {
+      "src": "/css/(.*)",
+      "dest": "/css/$1"
+    },
+    {
+      "src": "/js/(.*)",
+      "dest": "/js/$1"
+    },
+    {
+      "src": "/favicon.ico",
+      "dest": "/favicon.ico"
+    },
+    {
+      "src": "/$",
+      "dest": "/index.php"
+    },
+    {
+      "src": "/farmer/(.*)",
+      "dest": "/farmer/$1"
+    },
+    {
+      "src": "/provider/(.*)",
+      "dest": "/provider/$1"
+    },
+    {
+      "src": "/admin/(.*)",
+      "dest": "/admin/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}
